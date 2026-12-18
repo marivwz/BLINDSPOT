@@ -2,15 +2,9 @@
  <img src="front-end/img/wordmark.png" alt="Wordmark" width="300">
 </p>
 <p align="center">
-   <strong>SEE BEYOND THE INTERFACE.</strong>
-</p>
-<br><p align="center">
-  Plataforma de auditoria e diagnóstico de aplicações web.
+   <strong>SEE BEYOND THE INTERFACE</strong>
 </p>
 
-<p align="center">
-  <strong>Identifique. Analise. Melhore.</strong>
-</p>
 <br>
 Uma plataforma de auditoria inteligente para aplicações web, capaz de analisar diferentes aspectos de um site, identificar problemas, avaliar riscos e apresentar recomendações técnicas para correção.
 
